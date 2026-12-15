@@ -26,10 +26,10 @@ class TheaterService(private  val seatrep: SeatRepository) {
         fun getDescription(row: Int, num: Int) : String {
             return when {
                 row == 15 -> "Back Row"
-                row == 14 -> "Cheaper se.yrgo.theater.Entity.Seat"
+                row == 14 -> "Cheaper Seat"
                 num !in 4..<34 -> "Restricted View"
                 row <=2 -> "Best View"
-                else -> "Standard se.yrgo.theater.Entity.Seat"
+                else -> "Standard Seat"
             }
         }
 
@@ -41,7 +41,8 @@ class TheaterService(private  val seatrep: SeatRepository) {
         }
     }
 
-    fun find(num: Int, row: Char): Seat {
+    fun find(num: Int, row: Char): Seat? {
+
         return seatrep.findSeatBySeatRowAndNum(row, num)
     }
 

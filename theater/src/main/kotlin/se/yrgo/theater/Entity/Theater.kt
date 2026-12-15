@@ -37,6 +37,7 @@ class Theater {
                 hiddenSeats.add(Seat(seatRow =  row.toChar(), num =  num, price =  getPrice(row,num), description =  getDescription(row,num) ))
             }
         }
+
     }
 
 	val seats

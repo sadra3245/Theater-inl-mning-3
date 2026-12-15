@@ -13,8 +13,8 @@ class Seat(
     @field:Id
     @field:GeneratedValue (strategy = GenerationType.IDENTITY)
     val id: Long? = null,
-    val seatRow: Char = 'A',
-    val num: Int = 0,
+    val seatRow: Char? = 'A',
+    val num: Int? = 0,
     val price: BigDecimal = BigDecimal.ZERO,
     val description: String = ""
 )
